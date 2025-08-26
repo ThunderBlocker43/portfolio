@@ -50,7 +50,8 @@ export default function Portfolio() {
                     description:
                         "An experiment in p5.js exploring procedural generation and visuals.",
                     learnings: ["JavaScript logic", "Creative coding", "Visual design"],
-                    p5: true
+                    iframe: "blockbuster-escaperoom/index.html",
+                    aspectRatio: "16 / 9"
                 }
             ]
         },
@@ -86,7 +87,8 @@ export default function Portfolio() {
                     description:
                         "Een experiment in p5.js om procedurele generatie en visuals te onderzoeken.",
                     learnings: ["JavaScript logica", "Creative coding", "Visueel design"],
-                    p5: true
+                    iframe: "/blockbuster-escaperoom/index.html",
+                    aspectRatio: "16 / 9"
                 }
             ]
         }
@@ -129,11 +131,6 @@ export default function Portfolio() {
                         {<div className="project-view w-auto md:flex-none bg-white shadow rounded-2xl overflow-hidden flex justify-center">
                             {p.iframe && (
                                 <GameFrame src={p.iframe} title={p.name} aspectRatio={p.aspectRatio} />
-                            )}
-                            {p.p5 && (
-                                <div className="w-full h-[400px] flex items-center justify-center bg-gray-200">
-                                    <p className="text-gray-600">p5.js sketch placeholder</p>
-                                </div>
                             )}
                         </div>}
 
